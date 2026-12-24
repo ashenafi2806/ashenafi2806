@@ -89,15 +89,6 @@ I'm a **Computer Science graduate** and **Full-Stack Software Engineer** focused
 
 ---
 
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=ashenafi2806&show_icons=true&theme=tokyonight&hide_border=true" alt="Ashenafi's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashenafi2806&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
----
-
 <div align="center">
 
 **Let's build something impactful together!**  
